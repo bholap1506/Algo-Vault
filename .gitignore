@@ -1,0 +1,33 @@
+# Backend
+algo-vault-backend/target/
+algo-vault-backend/.idea/
+algo-vault-backend/*.iml
+algo-vault-backend/.DS_Store
+algo-vault-backend/*.log
+
+# Frontend
+algo-vault-frontend/node_modules/
+algo-vault-frontend/.idea/
+algo-vault-frontend/build/
+algo-vault-frontend/dist/
+algo-vault-frontend/.DS_Store
+algo-vault-frontend/*.log
+algo-vault-frontend/.env.local
+algo-vault-frontend/.env.development.local
+algo-vault-frontend/.env.test.local
+algo-vault-frontend/.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
